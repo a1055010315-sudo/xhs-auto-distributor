@@ -1,0 +1,18 @@
+{
+  "name": "xhs-auto-distributor",
+  "version": "0.1.0+codex.20260826164004",
+  "description": "Automatically plan and distribute Xiaohongshu media packages to paired iPhones through the LocalSend protocol.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "\u5c0f\u7ea2\u4e66\u81ea\u52a8\u5206\u53d1",
+    "shortDescription": "\u901a\u8fc7 LocalSend \u81ea\u52a8\u5206\u53d1\u56fe\u7247\u3001\u89c6\u9891\u548c\u6587\u6848",
+    "longDescription": "\u626b\u63cf\u6309\u4e1a\u52a1\u6574\u7406\u7684\u5c0f\u7ea2\u4e66\u4f5c\u54c1\u5305\uff0c\u9884\u89c8\u624b\u673a\u5206\u914d\u7ed3\u679c\uff0c\u7ecf\u786e\u8ba4\u540e\u901a\u8fc7 LocalSend \u534f\u8bae\u81ea\u52a8\u53d1\u9001\u5230\u5df2\u914d\u7f6e\u7684 iPhone\u3002",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "\u626b\u63cf\u6211\u7684\u5c0f\u7ea2\u4e66\u4f5c\u54c1\u76ee\u5f55\uff0c\u9884\u89c8\u5206\u914d\u7ed3\u679c\uff0c\u786e\u8ba4\u540e\u901a\u8fc7 LocalSend \u81ea\u52a8\u5206\u53d1\u3002"
+  }
+}
