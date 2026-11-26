@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书自动分发"
+  short_description: "自动扫描作品并通过 LocalSend 分发到 iPhone"
+  default_prompt: "扫描我的小红书作品目录，预览分配结果，确认后通过 LocalSend 自动分发。"
