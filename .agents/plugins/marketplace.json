@@ -1,0 +1,20 @@
+{
+  "name": "xhs-auto-distributor",
+  "interface": {
+    "displayName": "小红书素材分发"
+  },
+  "plugins": [
+    {
+      "name": "xhs-auto-distributor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/xhs-auto-distributor"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
